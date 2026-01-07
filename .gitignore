@@ -1,0 +1,108 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C/C++ compiled files
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+cmake-build-*/
+out/
+bin/
+lib/
+Debug/
+Release/
+x64/
+x86/
+.vs/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+!CMakePresets.json
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+_deps/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.cproject
+.settings/
+*.user
+*.suo
+*.ncb
+*.aps
+
+# Generated config files
+*Config.hpp
+!*Config.hpp.in
+
+# Precompiled headers
+*.pch
+*.gch
+cmake_pch.*
+
+# Coverage files
+*.gcov
+*.gcda
+*.gcno
+coverage/
+*.info
+
+# Sanitizer output
+*.asan
+*.tsan
+*.msan
+
+# Documentation generated files
+docs/html/
+docs/latex/
+Doxyfile.bak
+doxygen_warning.txt
+
+# Package manager directories
+vcpkg_installed/
+conan/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
